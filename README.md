@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FairCom provides data technology solutions including embedded databases, edge computing, MQTT broker, and legacy modernization. Founded in 1979, it serves customers in over 100 countries with products such as FairCom Edge, FairCom MQ, FairCom DB, FairCom RTG, and FairCom ISAM, delivering high‑performance, reliable data management for industrial IoT, financial services, retail, and more.
+Faircom is a technology company that provides data integration and management solutions for enterprises. It offers a suite of products and services designed to help organizations securely store, process, and analyze large volumes of data across multiple environments. Faircom focuses on delivering high-performance, scalable platforms that support real-time data streaming, analytics, and compliance requirements. The company serves industries such as finance, healthcare, and logistics, aiming to enable digital transformation through robust data infrastructure.
 
-**Areas:** Company · Data Technology · Embedded Database · Industrial IoT · Legacy Modernization
+**Areas:** Company · Data Integration · Enterprise Software · Real-time Analytics · Cloud
 
 ## Faircom on APIs.io
 
 Everything profiled for Faircom is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/faircom/](https://apis.io/providers/faircom/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [FairCom Edge API](https://apis.io/apis/faircom/faircom-edge-api/) — API documentation for FairCom Edge product, covering connectors and data management.
 
 ### Published properties
 
@@ -108,15 +104,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.8** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 22.3** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.9 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 40.5 |
+| Developer ergonomics | 47.6 |
 | Access clarity | 40.0 |
 
 **Agent readiness 5.5** — agent-aware
